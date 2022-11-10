@@ -2,7 +2,7 @@
 
 **1. Posts**
 * Users can read posts
-* Users can create a new post in the form of questions and/or content
+* Users can create a new post in the form of a question
 * Users can edit a post that they wrote
 * Users can delete a post that they wrote
 
